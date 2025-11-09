@@ -1,1 +1,1 @@
-Welcome to the tfo-creaturetracker wiki!
+TFO.creaturetracker is a full-stack web application designed to enhance the gameplay experience for users of [The Final Outpost](https://finaloutpost.net). Built with Next.js and deployed on Vercel, it provides a comprehensive suite of tools for managing creature collections, planning breeding strategies, and tracking research objectives.
